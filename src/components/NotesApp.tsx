@@ -69,8 +69,8 @@ export default function Notes () {
                             </svg>
                         </div>
                         <div className="brand-text">
-                            <h1>Aether Notes</h1>
-                            <p className="brand-tagline">Futuristic Anti-Gravity Notes</p>
+                            <h1>Notes</h1>
+                            <p className="brand-tagline">Your comfortable note-taking companion</p>
                         </div>
                     </div>
                     
